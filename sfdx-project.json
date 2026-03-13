@@ -1,0 +1,12 @@
+{
+  "packageDirectories": [
+    {
+      "path": "force-app",
+      "default": true
+    }
+  ],
+  "name": "ats-project",
+  "namespace": "ats-project",
+  "sfdcLoginUrl": "https://https://ats-project-dev-ed.develop.my.salesforce.com/",
+  "sourceApiVersion": "66.0"
+}
