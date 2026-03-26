@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Studies_Validation</fullName>
+    <active>true</active>
+    <description>Validate that the field is not empty when Status is different than &quot;New&quot;.</description>
+    <errorConditionFormula>AND(
+  NOT(ISPICKVAL(Status, &quot;New&quot;)),
+  ISBLANK(Studies__c)
+)</errorConditionFormula>
+    <errorDisplayField>Studies__c</errorDisplayField>
+    <errorMessage>The field must not be empty when Status field is different than &quot;New&quot;.</errorMessage>
+</ValidationRule>
